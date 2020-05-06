@@ -8,7 +8,13 @@ We'll use GitHub issues and pull requests on the BiocCheck repository to propose
 
   https://github.com/Bioconductor/BiocCheck/issues
 
-If you have ideas, open an issue, tag it with 'Hackathon' and your best guess at the level(s) of expertise required to implement the feature so that others can identify projects they might be interested in helping with.
+If you have ideas or suggestions, open an issue and include a section in the issue with suggested labels including 'Hackathon' and your best guess at the level(s) of expertise required to implement the feature so that others can identify projects they might be interested in helping with.
+
+Currently the following labels are available: 
+* Hackathon (all issues)
+* Beginner
+* Intermediate
+* Advanced
 
 Communication about the hackathon will be on the #bioccheck-a-thon channel of the Community Slack.
 
