@@ -1,4 +1,4 @@
-# Join the 'BiocCheck-a-thon' during the week of May 18.
+# Join the 'BiocCheck-a-thon' May 18 - 22, 2020
 
 'BiocCheck' is run on packages contributed to Bioconductor. It implements checks that are different from those in R CMD build / R CMD check, with the overall goal of increasing the robustness, interoperability, and support  of Bioconductor packages. Perhaps you have ideas or opinions about what makes a good Bioconductor package; implementing a check in BiocCheck is one way to help others see your wisdom!
 
